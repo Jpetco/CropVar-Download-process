@@ -1,5 +1,5 @@
 Current CropVAR production pipeline
-1. Discover publicly available paired-end Illumina whole-genome sequencing data from ENA.
+1. Discover publicly available paired-end Illumina whole-genome sequencing data from ENA. (for me I create a list of references and ena to feed it)
 2. Identify suitable reference genomes from NCBI.
 3. Select populations based on sample count, estimated sequencing depth, and data size.
 4. Download paired-end FASTQs and prepare reference genomes on HPC3.
