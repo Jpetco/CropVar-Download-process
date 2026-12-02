@@ -1,77 +1,78 @@
-## CropVAR — Project Statistics
+CropVAR - Project Progress
 
-**Last updated: December 2, 2026**
+Processing started: November 23, 2026 Last updated: December 2, 2026
+Project Statistics
+	•	81 species identified in sequencing manifests
+	•	45 species with archived genomes
+	•	1,760 individuals archived
+	•	1,760 CRAM files generated
+	•	1,760 GVCF files generated
+	•	391 individuals processed through DELLY
+	•	15 fully processed populations
 
-| Metric | Value |
-|---|---:|
-| Species in sequencing manifests | 81 |
-| Species with archived genomes | **45** |
-| Individuals archived | **1,760** |
-| CRAM files generated | 1,760 |
-| GVCF files generated | 1,760 |
-| Individuals processed through DELLY | 391 |
-| Fully processed populations | 15 |
-| Recorded GPU-hours | 428.36 |
-| Recent processing rate | 184 individuals/day |
-| Batch 4 individuals per GPU-hour | 3.25 |
-| CRAM storage | 1.882 TB |
-| GVCF storage | 0.996 TB |
-| **Combined CRAM and GVCF storage** | **2.878 TB** |
-| Earliest retained completion record | November 23, 2026 |
+Computational Performance
+	•	428.36 recorded GPU-hours
+	•	184 individuals processed per day (recent throughput)
+	•	3.25 individuals processed per GPU-hour (Batch 4)
+	•	18.49 minutes of allocated GPU time per individual (Batch 4)
+	•	9.28 minutes median successful GPU job runtime
+	•	15.21 minutes mean successful GPU job runtime
 
-## Species-Level Progress
+Data Generated
+	•	1.882 TB - CRAM alignments
+	•	0.996 TB - Individual GVCFs
+	•	2.878 TB - Combined archived genomic data
 
-| Species | Archived individuals | DELLY completed |
-|---|---:|:---:|
-| *Amaranthus hypochondriacus* | 23 | ✓ |
-| *Arabidopsis halleri* | 56 | ✓ |
-| *Arabidopsis lyrata* | 112 | — |
-| *Arabidopsis thaliana* | 199 | — |
-| *Arabis alpina* | 64 | ✓ |
-| *Arachis duranensis* | 14 | ✓ |
-| *Beta vulgaris* | 8 | — |
-| *Brachypodium distachyon* | 4 | ✓ |
-| *Brassica oleracea* | 7 | — |
-| *Buddleja alternifolia* | 10 | — |
-| *Capsella grandiflora* | 36 | — |
-| *Capsella rubella* | 3 | — |
-| *Carica papaya* | 43 | ✓ |
-| *Castanea mollissima* | 19 | ✓ |
-| *Coffea canephora* | 34 | ✓ |
-| *Corylus avellana* | 23 | — |
-| *Cucumis melo* | 66 | — |
-| *Cucumis sativus* | 8 | — |
-| *Durio zibethinus* | 32 | ✓ |
-| *Ficus carica* | 13 | — |
-| *Lotus japonicus* | 15 | — |
-| *Malus domestica* | 15 | — |
-| *Malus sylvestris* | 9 | — |
-| *Mangifera indica* | 1 | — |
-| *Medicago truncatula* | 48 | — |
-| *Nelumbo nucifera* | 1 | — |
-| *Oryza barthii* | 21 | ✓ |
-| *Oryza brachyantha* | 16 | ✓ |
-| *Oryza glumipatula* | 21 | ✓ |
-| *Oryza longistaminata* | 18 | ✓ |
-| *Oryza meridionalis* | 18 | ✓ |
-| *Oryza punctata* | 8 | ✓ |
-| *Oryza rufipogon* | 194 | — |
-| *Oryza sativa* | 200 | — |
-| *Phaseolus vulgaris* | 6 | — |
-| *Populus deltoides* | 30 | — |
-| *Prunus persica* | 199 | — |
-| *Rhododendron griersonianum* | 31 | — |
-| *Ricinus communis* | 35 | — |
-| *Salix dunnii* | 22 | — |
-| *Sesamum indicum* | 5 | — |
-| *Thlaspi arvense* | 14 | — |
-| *Vigna radiata* | 33 | — |
-| *Vigna unguiculata* | 21 | — |
-| *Xanthoceras sorbifolium* | 5 | — |
-| **45 species** | **1,760** | **15 species** |
+Species-Level Progress
+Completed Population Genomic and Structural Variant Analyses
+15 species · 391 individuals
+	•	Amaranthus hypochondriacus - 23
+	•	Arabidopsis halleri - 56
+	•	Arabis alpina - 64
+	•	Arachis duranensis - 14
+	•	Brachypodium distachyon - 4
+	•	Carica papaya - 43
+	•	Castanea mollissima - 19
+	•	Coffea canephora - 34
+	•	Durio zibethinus - 32
+	•	Oryza barthii - 21
+	•	Oryza brachyantha - 16
+	•	Oryza glumipatula - 21
+	•	Oryza longistaminata - 18
+	•	Oryza meridionalis - 18
+	•	Oryza punctata - 8
 
-*✓ indicates completed DELLY structural variant processing.
-— indicates processing has not been confirmed complete.*
+Archived Genomes Awaiting Completed Downstream Analyses
+30 species · 1,369 individuals
+	•	Arabidopsis lyrata - 112
+	•	Arabidopsis thaliana - 199
+	•	Beta vulgaris - 8
+	•	Brassica oleracea - 7
+	•	Buddleja alternifolia - 10
+	•	Capsella grandiflora - 36
+	•	Capsella rubella - 3
+	•	Corylus avellana - 23
+	•	Cucumis melo - 66
+	•	Cucumis sativus - 8
+	•	Ficus carica - 13
+	•	Lotus japonicus - 15
+	•	Malus domestica - 15
+	•	Malus sylvestris - 9
+	•	Mangifera indica - 1
+	•	Medicago truncatula - 48
+	•	Nelumbo nucifera - 1
+	•	Oryza rufipogon - 194
+	•	Oryza sativa - 200
+	•	Phaseolus vulgaris - 6
+	•	Populus deltoides - 30
+	•	Prunus persica - 199
+	•	Rhododendron griersonianum - 31
+	•	Ricinus communis - 35
+	•	Salix dunnii - 22
+	•	Sesamum indicum - 5
+	•	Thlaspi arvense - 14
+	•	Vigna radiata - 33
+	•	Vigna unguiculata - 21
+	•	Xanthoceras sorbifolium - 5
 
-*GPU-hours reflect the available HPC3 accounting records.
-Processing statistics are updated periodically.*
+Statistics are updated periodically as processing continues on UCI HPC3 and the Gaut Lab computing cluster. The processing start date and GPU-hours reflect available HPC3 accounting records.
