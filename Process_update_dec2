@@ -1,0 +1,77 @@
+## CropVAR — Project Statistics
+
+**Last updated: December 2, 2026**
+
+| Metric | Value |
+|---|---:|
+| Species in sequencing manifests | 81 |
+| Species with archived genomes | **45** |
+| Individuals archived | **1,760** |
+| CRAM files generated | 1,760 |
+| GVCF files generated | 1,760 |
+| Individuals processed through DELLY | 391 |
+| Fully processed populations | 15 |
+| Recorded GPU-hours | 428.36 |
+| Recent processing rate | 184 individuals/day |
+| Batch 4 individuals per GPU-hour | 3.25 |
+| CRAM storage | 1.882 TB |
+| GVCF storage | 0.996 TB |
+| **Combined CRAM and GVCF storage** | **2.878 TB** |
+| Earliest retained completion record | November 23, 2026 |
+
+## Species-Level Progress
+
+| Species | Archived individuals | DELLY completed |
+|---|---:|:---:|
+| *Amaranthus hypochondriacus* | 23 | ✓ |
+| *Arabidopsis halleri* | 56 | ✓ |
+| *Arabidopsis lyrata* | 112 | — |
+| *Arabidopsis thaliana* | 199 | — |
+| *Arabis alpina* | 64 | ✓ |
+| *Arachis duranensis* | 14 | ✓ |
+| *Beta vulgaris* | 8 | — |
+| *Brachypodium distachyon* | 4 | ✓ |
+| *Brassica oleracea* | 7 | — |
+| *Buddleja alternifolia* | 10 | — |
+| *Capsella grandiflora* | 36 | — |
+| *Capsella rubella* | 3 | — |
+| *Carica papaya* | 43 | ✓ |
+| *Castanea mollissima* | 19 | ✓ |
+| *Coffea canephora* | 34 | ✓ |
+| *Corylus avellana* | 23 | — |
+| *Cucumis melo* | 66 | — |
+| *Cucumis sativus* | 8 | — |
+| *Durio zibethinus* | 32 | ✓ |
+| *Ficus carica* | 13 | — |
+| *Lotus japonicus* | 15 | — |
+| *Malus domestica* | 15 | — |
+| *Malus sylvestris* | 9 | — |
+| *Mangifera indica* | 1 | — |
+| *Medicago truncatula* | 48 | — |
+| *Nelumbo nucifera* | 1 | — |
+| *Oryza barthii* | 21 | ✓ |
+| *Oryza brachyantha* | 16 | ✓ |
+| *Oryza glumipatula* | 21 | ✓ |
+| *Oryza longistaminata* | 18 | ✓ |
+| *Oryza meridionalis* | 18 | ✓ |
+| *Oryza punctata* | 8 | ✓ |
+| *Oryza rufipogon* | 194 | — |
+| *Oryza sativa* | 200 | — |
+| *Phaseolus vulgaris* | 6 | — |
+| *Populus deltoides* | 30 | — |
+| *Prunus persica* | 199 | — |
+| *Rhododendron griersonianum* | 31 | — |
+| *Ricinus communis* | 35 | — |
+| *Salix dunnii* | 22 | — |
+| *Sesamum indicum* | 5 | — |
+| *Thlaspi arvense* | 14 | — |
+| *Vigna radiata* | 33 | — |
+| *Vigna unguiculata* | 21 | — |
+| *Xanthoceras sorbifolium* | 5 | — |
+| **45 species** | **1,760** | **15 species** |
+
+*✓ indicates completed DELLY structural variant processing.
+— indicates processing has not been confirmed complete.*
+
+*GPU-hours reflect the available HPC3 accounting records.
+Processing statistics are updated periodically.*
