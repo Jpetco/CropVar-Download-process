@@ -1,0 +1,27 @@
+Current CropVAR production pipeline
+1. Discover publicly available paired-end Illumina whole-genome sequencing data from ENA.
+2. Identify suitable reference genomes from NCBI.
+3. Select populations based on sample count, estimated sequencing depth, and data size.
+4. Download paired-end FASTQs and prepare reference genomes on HPC3.
+5. Verify FASTQ file sizes and MD5 checksums.
+6. Align reads using GPU-accelerated Parabricks fq2bam.
+7. Generate sorted, duplicate-marked, indexed BAM files.
+8. Delete FASTQs after successful alignment.
+9. Perform GPU-accelerated variant calling using Parabricks HaplotypeCaller to generate individual GVCFs.
+10. Convert BAM files to lossless CRAM files using SAMtools.
+11. Verify BAM and CRAM alignment equivalence.
+12. Delete redundant BAM files after successful validation and variant calling.
+13. Transfer CRAMs, GVCFs, indexes, and reference genomes from HPC3 to gcluster using rsync.
+14. Verify transferred files using SHA-256 checksums.
+15. Delete successfully archived files from HPC3 after receiving archive confirmation.
+16. Automatically download additional samples as storage becomes available.
+17. Identify completed populations on gcluster.
+18. Perform population-level joint genotyping using GATK, retaining variant and nonvariant sites.
+19. Calculate individual sequencing coverage using Mosdepth.
+20. Mask low-quality genotypes and recalculate allele frequencies using BCFtools.
+21. Generate filtered biallelic SNP datasets.
+22. Phase haplotypes using Beagle.
+23. Discover and genotype population-level structural variants using DELLY.
+24. Calculate local PCA in 100 kb windows, folded site frequency spectra, and individual SNP heterozygosity.
+25. Validate final datasets and generate population metadata, file manifests, and checksums.
+26. Retain processed genomic datasets on gcluster for downstream evolutionary analyses.
