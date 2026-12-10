@@ -11,3 +11,18 @@ Are inversions maintaining functional variation?	SV genotypes × protein haploty
 Do duplicated genes experience relaxed selection?	Gene copy number × conservation × polymorphism
 Can we predict variation in unstudied species?	Comparative history × population variation
 
+
+
+
+Selfing × lifespan	Does lifespan modify the evolutionary effects of selfing?
+Selfing × domestication	Does domestication amplify the effects of inbreeding?
+Genome size × SVs	Do larger genomes tolerate more structural variation?
+Repeat content × SVs	Do repetitive genomes generate more rearrangements?
+Ploidy × gene duplication	Does genetic redundancy relax selection?
+Lifespan × mutation age	Do perennial plants maintain older polymorphisms?
+Pollination × population structure	Does pollination influence gene flow?
+Geography × diversity	Do widespread species maintain more variation?
+Conservation × allele frequency	Does long-term conservation predict present-day variation?
+Mating system × noncoding evolution	Does selfing change regulatory constraint?
+Photosynthesis × protein evolution	Is molecular evolution different between C3 and C4 plants?
+Sexual system × balancing selection	Does reproductive biology influence polymorphism persistence?
